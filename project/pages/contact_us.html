@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>contact us</title>
+    <link rel="stylesheet" href="../css/contact_us.css">
+    <link rel="stylesheet" href="../css/header_style.css">
+    <link rel="icon" href="../images/icon.png">
+    <link rel="stylesheet" href="../fontawesome/css/all.min.css">
+</head>
+
+</head>
+
+<body>
+    <header>
+        <a id="menu" class="home_page_link" href=""><i class="fa-solid fa-bars"></i></a>
+        <a id="contact_us" class="home_page_link" href="contact_us.html">צור קשר</a>
+        <nav id="pages_links">
+            <a class="home_page_link" href="../home_page.html">דף הבית</a>
+            <a class="home_page_link" href="about.html">אודות</a>
+
+            <div id="gallery_menu" class="home_page_link">
+                <a href="gallery.html">גלריות</a>
+                <ul id="gallery_submenu">
+                    <li><a href="newborn.html">ניו בורן</a></li>
+                    <li><a href="smash.html">סמאשקייק</a></li>
+                    <li><a href="family.html">משפחה</a></li>
+                </ul>
+            </div>
+            <a class="home_page_link" href="costumers_stories.html">סיפורי לקוחות</a>
+        </nav>
+        <a class="home_page_link" href="../home_page.html">
+            <img id="logo" src="../images/Website-logo-01.gif" alt="logo"></a>
+    </header>
+
+    <main>
+        <i id="chat_with_us" class="fa-regular fa-comments"></i>
+        <form>
+            <label for="fullname_field"></label>
+            <input name="fullname" id="fullname_field" placeholder="שם" required>
+
+            <label for="email_field"></label>
+            <input type="email" name="email" id="email_field" placeholder="אימייל" required>
+
+            <label for="message"></label>
+            <textarea name="message" id="message" placeholder="כמה מילים"></textarea>
+
+            <fieldset>
+
+                <legend>סוג צילומים</legend>
+
+                <div>
+                    <input type="radio" name="type" id="newborn" value="1" />
+                    <label for="newborn">ניו בורן</label>
+                </div>
+
+                <div>
+                    <input type="radio" name="type" id="smash" value="2" />
+                    <label for="smash">סמאשקייק</label>
+                </div>
+
+                <div>
+                    <input type="radio" name="type" id="family" value="3" />
+                    <label for="family">משפחה</label>
+                </div>
+
+            </fieldset>
+
+            <button type="submit">שלח</button>
+
+        </form>
+    </main>
+
+    <footer>
+        <div>
+            <p id="email" href="">ayala.veig@gmail.com</p>
+            <p id="address" href="">משה רבינו 10 לוד</p>
+            <p id="phone" href="">0505050505</p>
+            <p id="facebook" href="">www.facebook.com/Photographer</p>
+        </div>
+        <p>Copyright 2024 © All rights Reserved. created by - Sari Kahana, Chevy Pollak & Batya Zilberberg</p>
+    </footer>
+</body>
+
+</html>
